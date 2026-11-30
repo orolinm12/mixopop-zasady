@@ -15,6 +15,7 @@
   h1 { font-size: 28px; line-height: 1.2; margin: 8px 0 4px; }
   h2 { font-size: 20px; margin: 28px 0 6px; }
   section { background: var(--card); border-radius: 16px; padding: 8px 20px 16px; margin: 20px 0; }
+  ul { padding-left: 22px; }
   .meta { color: var(--muted); font-size: 15px; }
   nav a, a { color: var(--accent); }
   mark { background: var(--mark); color: inherit; padding: 0 4px; border-radius: 4px; }
@@ -22,24 +23,71 @@
 </head>
 <body>
 <h1>Mixopop</h1>
-<p class="meta">Zásady ochrany súkromia · Privacy Policy · účinné od / effective 20. 11. 2026</p>
+<p class="meta">Zásady ochrany súkromia · Privacy Policy · účinné od / effective 30. 11. 2026</p>
 <nav><a href="#sk">Slovensky</a> · <a href="#en">English</a></nav>
 
 <section id="sk" lang="sk">
 <h2>Stručne</h2>
-<p>Mixopop <strong>nezbiera, neposiela ani nepredáva žiadne osobné údaje</strong>. Hra nemá prístup na
-internet a nemá reklamy, analytiku, účty ani chat.</p>
+<p>Mixopop <strong>nepredáva žiadne údaje</strong>. Hra sama nemá reklamy ani analytiku a nemá účty, mená
+ani chat. Bez spoločného hrania hra neposiela nič o hre ani o dieťati; z telefónu môžu odísť len technické
+záznamy knižnice Google Play Billing o tom, ako funguje nákup (pozri Čo sa ukladá). Spoločné hranie
+s kamarátmi zapína rodič; vtedy telefón posiela len to, čo hra spolu potrebuje (postavička, jej oblečenie,
+pripravené obrázky), cez náš server k deťom v tej istej miestnosti, a server nič neukladá (podrobne v časti
+Spoločné hranie).</p>
 
 <h2>Kto hru vydáva</h2>
 <p>Mixopop vydáva Martin Orolin. Kontakt: <a href="mailto:info@mptc-technologies.com">info@mptc-technologies.com</a>.</p>
 
 <h2>Čo sa ukladá</h2>
-<p>Postup v hre (nájdené veci, recepty, dom, oblečenie postavičky, mince) a nastavenie zvuku sa
-ukladajú <strong>len v telefóne</strong>, v priečinku, ktorý Android vyhradí hre. K týmto údajom
-nemá vývojár prístup.</p>
-<p>Knižnica Google Play Billing, cez ktorú hra nakupuje, si môže v telefóne viesť vlastné technické
-záznamy pre Google. Hra nemá prístup na internet, takže sa z nej neodošlú; vývojár k nim nemá
-prístup.</p>
+<p>Postup v hre (nájdené veci, recepty, dom, oblečenie postavičky, mince), nastavenie zvuku, to, či rodič
+zapol spoločné hranie, veci, ktoré sú práve na ceste ku kamarátovi (darček, spoločná výroba), a náhodné
+čísla prijatých darčekov (aby sa nezdvojili) sa ukladajú <strong>len v telefóne</strong>, v priečinku,
+ktorý Android vyhradí hre. K týmto údajom nemá vývojár prístup.</p>
+<p>Knižnica Google Play Billing, cez ktorú hra nakupuje, si v telefóne vedie vlastné technické záznamy
+o tom, ako funguje (napríklad či sa podarilo spojiť s Obchodom Google Play a či jej volanie uspelo). Keďže
+hra má prístup na internet, knižnica ich môže posielať Googlu kedykoľvek, keď je telefón pripojený, aj bez
+spoločného hrania. Spracúva ich Google podľa svojich podmienok na zlepšenie knižnice; vývojár k nim nemá
+prístup a nemôže ich zmazať.</p>
+
+<h2>Spoločné hranie</h2>
+<p>Spoločné hranie je vypnuté, kým ho rodič nezapne za bránou pre dospelého. Aj potom sa spojenie
+spoločného hrania otvorí len vtedy, keď dieťa na obrazovke Spolu ťukne na novú miestnosť alebo na pridanie
+sa do miestnosti; pri štarte ani počas bežnej hry sa samo neotvorí. Knižnica Google Play Billing sa so
+svojimi technickými záznamami môže pripojiť aj bez toho (pozri Čo sa ukladá).</p>
+<p>Počas spoločného hrania telefón posiela:</p>
+<ul>
+<li>poloha a pohyb postavičky v hernom svete a svet, v ktorom je (nie poloha telefónu),</li>
+<li>oblečenie a vec v ruke, výraz tváre a obrázkové emócie,</li>
+<li>tvoj dom, keď ťa kamarát navštívi,</li>
+<li>darované veci a veci na spoločnom stole pri spoločnej výrobe,</li>
+<li>udalosti hier (naháňačka, preteky k vlajke),</li>
+<li>kód miestnosti zo štyroch obrázkov a verzia hry.</li>
+</ul>
+<p>Neposiela meno, text, hlas, fotky, polohu telefónu, kontakty, identifikátory zariadenia (napríklad IMEI,
+sériové číslo alebo MAC adresu) ani reklamné ID.</p>
+<p>Údaje idú cez náš server len deťom v tej istej miestnosti. Keď dieťa zaklope do miestnosti, server ešte
+pred vpustením ukáže jeho oblečenie tvorcovi miestnosti, aby videl, koho púšťa. Server údaje len
+preposiela: hru nepočíta, nič neukladá na disk a do záznamu píše každých 10 minút len počty (koľko je
+miestností a spojení). Posledný stav a oblečenie každého dieťaťa drží len v pamäti, aby ich hneď videl
+kamarát, ktorý príde neskôr; zabudne ich, keď dieťa odíde alebo sa po výpadku do 2 minút nevráti, a miestnosť
+zanikne najneskôr 2 minúty po tom, čo z nej všetci odídu.</p>
+<p>Server beží u poskytovateľa hostingu v Európskej únii, ktorý údaje spracúva len ako náš
+sprostredkovateľ podľa zmluvy o spracúvaní osobných údajov. Spojenie je šifrované (TLS).</p>
+<p>Pri spojení server vidí IP adresu telefónu, ako každý server na internete. Používa ju len počas
+spojenia na doručenie správ a na to, aby jedna adresa neobsadila celý server (z jednej adresy IPv4 najviac
+128 spojení a 32 miestností naraz, z jednej siete IPv6 najviac 32 spojení a 8 miestností), a nikam ju nezapíše.
+Miestnosť, ktorú telefón vytvorí, si na ten účel nesie kľúčovaný odtlačok adresy (nie samotnú adresu): drží sa
+len v pamäti, kým miestnosť existuje, najviac 120 sekúnd po odpojení posledného dieťaťa. Ak z jednej adresy
+príde zlý kód miestnosti, server si
+na obmedzenie hádania kódov nechá v pamäti len jednosmerný odtlačok adresy (nie samotnú adresu), najviac
+10 minút po poslednom zlom kóde, a potom ho zmaže. Server telefónu pridelí číslo spojenia a náhodný kľúč
+na návrat po výpadku; oboje žije len v pamäti a zanikne, keď dieťa z miestnosti odíde.</p>
+<p>Právny základ: údaje spoločného hrania spracúvame, aby sme poskytli funkciu, o ktorú dieťa so súhlasom
+rodiča samo požiada (čl. 6 ods. 1 písm. b) GDPR); odtlačok adresy pri zlom kóde a obmedzenie spojení
+a miestností z jednej adresy z oprávneného záujmu na ochrane služby pred hádaním kódov a preťažením (čl. 6 ods. 1
+písm. f) GDPR).</p>
+<p>Rodič môže spoločné hranie kedykoľvek vypnúť: tlačidlo Spolu, zámok vpravo hore, brána pre dospelého
+a Vypnúť. Dieťa z miestnosti odíde jedným ťuknutím a po zavretí hry sa miestnosť neukladá.</p>
 
 <h2>Záloha Androidu</h2>
 <p>Android môže súbor s postupom aj nastavenie zvuku zálohovať do Google účtu používateľa telefónu
@@ -50,18 +98,27 @@ v nastaveniach telefónu (Google → Záloha).</p>
 <h2>Hlásenia o pádoch</h2>
 <p>Ak používateľ v nastaveniach telefónu povolil zdieľanie diagnostiky, Google Play môže vývojárovi
 ukázať súhrnné a anonymné hlásenia o pádoch a zamrznutiach hry (služba Android vitals). Hra sama
-nič neposiela.</p>
+hlásenia o pádoch neposiela.</p>
 
 <h2>Povolenia</h2>
-<p>Hra nežiada povolenia, ktoré by bolo treba potvrdiť. Má dve bežné povolenia, ktoré Android udelí
-pri inštalácii: nákup cez Google Play (<code>com.android.vending.BILLING</code>) a zistenie, či je telefón
+<p>Hra nežiada povolenia, ktoré by bolo treba potvrdiť. Má tri bežné povolenia, ktoré Android udelí pri
+inštalácii: prístup na internet (<code>android.permission.INTERNET</code>) na spoločné hranie a pre knižnicu
+Google Play Billing, nákup cez Google Play (<code>com.android.vending.BILLING</code>) a zistenie, či je telefón
 pripojený k sieti (<code>android.permission.ACCESS_NETWORK_STATE</code>, vyžaduje ho knižnica Google Play
-Billing). Hra nemá prístup na internet a nepoužíva polohu, fotoaparát, mikrofón, kontakty ani
-identifikátory zariadenia.</p>
+Billing). Hra nepoužíva polohu, fotoaparát, mikrofón ani kontakty a nečíta identifikátory zariadenia (IMEI,
+sériové číslo, MAC adresu) ani reklamné ID; pri spoločnom hraní server vidí IP adresu telefónu a pridelí mu
+číslo spojenia (pozri Spoločné hranie).</p>
 
 <h2>Deti</h2>
-<p>Mixopop je hra pre deti. Keďže nezbiera žiadne údaje, neposiela ani neukladá ani údaje detí. V hre
-nie je voľný text ani kontakt s inými ľuďmi.</p>
+<p>Mixopop je hra pre deti. Bez spoločného hrania hra od detí neposiela nič okrem technických záznamov
+knižnice Google Play Billing (pozri Čo sa ukladá). Pri spoločnom hraní sa posiela len to, čo je opísané
+vyššie, a len k deťom v tej istej miestnosti; nie je tu voľný text, hlas, mená ani vlastné obrázky
+a kamarát sa pridá len cez kód, keď ho tvorca miestnosti pustí.</p>
+<p>Deti v USA (COPPA): IP adresu a číslo spojenia používame len na prevádzku a ochranu služby (doručenie
+správ k deťom v miestnosti, obmedzenie spojení z jednej adresy a obmedzenie hádania kódov). Od detí nezbierame meno, kontakt, polohu telefónu
+ani iné osobné údaje, nič neukladáme a nič nepoužívame na reklamu ani na profilovanie. Technické záznamy
+knižnice Google Play Billing spracúva Google podľa svojich podmienok (pozri Čo sa ukladá). Rodič sa môže
+kedykoľvek ozvať na <a href="mailto:info@mptc-technologies.com">info@mptc-technologies.com</a>.</p>
 
 <h2>Platby</h2>
 <p>Hra ponúka jeden nákup v aplikácii, ktorý odomkne všetky svety; pláž je zadarmo. Cena a tlačidlo
@@ -74,27 +131,92 @@ schvaľuje on.</p>
 <h2>Ako údaje zmazať</h2>
 <p>Odinštalovaním hry sa postup v telefóne zmaže. Záloha v Google účte je súčasťou zálohy celého
 telefónu; zmazať sa dá v nastaveniach Google účtu (Disk Google → Zálohy), no tým sa zmaže záloha
-celého zariadenia, nielen tejto hry.</p>
+celého zariadenia, nielen tejto hry. Na serveri nie je čo zmazať: údaje spoločného hrania sa neukladajú
+a odtlačok adresy zmizne najneskôr 10 minút po poslednom zlom kóde a 120 sekúnd po odpojení posledného
+dieťaťa z miestnosti.</p>
+
+<h2>Vaše práva</h2>
+<p>Dieťa aj jeho rodič majú podľa GDPR právo na prístup k údajom, na ich opravu, vymazanie a prenesenie,
+na obmedzenie spracúvania a právo namietať proti spracúvaniu z oprávneného záujmu (čl. 21 GDPR), teda proti
+odtlačku adresy pri zlom kóde a obmedzeniu spojení a miestností z jednej adresy. Server údaje spoločného hrania
+neukladá a odtlačok zmizne najneskôr 10 minút po poslednom zlom kóde a 120 sekúnd po odpojení posledného dieťaťa
+z miestnosti, takže po skončení miestnosti o dieťati nič nemáme; technické záznamy knižnice Google Play
+Billing spravuje Google. Žiadosti a otázky posielajte na
+<a href="mailto:info@mptc-technologies.com">info@mptc-technologies.com</a>. Máte aj právo podať sťažnosť
+dozornému orgánu (čl. 13 ods. 2 a čl. 77 GDPR) — na Slovensku Úradu na ochranu osobných údajov Slovenskej
+republiky, inde dozornému orgánu vo vašej krajine.</p>
 
 <h2>Zmeny</h2>
-<p>Ak sa tieto zásady zmenia, nové znenie bude na tejto stránke s novým dátumom účinnosti.</p>
+<p>Ak sa tieto zásady zmenia, nové znenie bude na tejto stránke s novým dátumom účinnosti. Toto znenie je
+účinné od 30. 11. 2026.</p>
 </section>
 
 <section id="en" lang="en">
 <h2>In short</h2>
-<p>Mixopop <strong>does not collect, send or sell any personal data</strong>. The game has no internet
-access and no ads, analytics, accounts or chat.</p>
+<p>Mixopop <strong>does not sell any data</strong>. The game itself has no ads or analytics and has no
+accounts, names or chat. Without playing together, the game sends nothing about the game or the child;
+only the Google Play Billing library's technical records about how the purchase works may leave the phone
+(see What is stored). Playing together with friends is turned on by a parent; then the phone sends only
+what playing together needs (the character, its outfit, ready-made pictures), through our server to
+children in the same room, and the server stores nothing (details in Playing together).</p>
 
 <h2>Who publishes the game</h2>
 <p>Mixopop is published by Martin Orolin. Contact: <a href="mailto:info@mptc-technologies.com">info@mptc-technologies.com</a>.</p>
 
 <h2>What is stored</h2>
-<p>Game progress (found items, recipes, house, character outfit, coins) and the sound setting are
-stored <strong>only on the phone</strong>, in the folder Android reserves for the game. The developer
-has no access to this data.</p>
-<p>The Google Play Billing library, which the game uses for the purchase, may keep its own technical
-records for Google on the phone. The game has no internet access, so they are not sent from it; the
-developer has no access to them.</p>
+<p>Game progress (found items, recipes, house, character outfit, coins), the sound setting, whether a
+parent turned on playing together, items that are on their way to a friend (a gift, making things
+together) and random numbers of received gifts (so that they are not doubled) are stored <strong>only on
+the phone</strong>, in the folder Android reserves for the game. The developer has no access to this
+data.</p>
+<p>The Google Play Billing library, which the game uses for the purchase, keeps its own technical records
+on the phone about how it works (for example whether it connected to the Google Play Store and whether its
+calls succeeded). Because the game has internet access, the library may send them to Google whenever the
+phone is online, even without playing together. Google processes them under its own terms to improve the
+library; the developer has no access to them and cannot delete them.</p>
+
+<h2>Playing together</h2>
+<p>Playing together is off until a parent turns it on behind the adult gate. Even then the
+playing-together connection opens only when the child taps new room or join on the Together screen; it
+never opens on its own at start or during normal play. The Google Play Billing library may connect with
+its technical records regardless (see What is stored).</p>
+<p>While playing together, the phone sends:</p>
+<ul>
+<li>the position and movement of the character in the game world and which world it is in (not the
+phone's location),</li>
+<li>its outfit and the item in its hand, its facial expression and picture emotions,</li>
+<li>your house during a visit from a friend,</li>
+<li>gifted items and items on the shared table when making things together,</li>
+<li>game events (tag, race to the flag),</li>
+<li>the four-picture room code and the game version.</li>
+</ul>
+<p>It does not send names, text, voice, photos, the phone's location, contacts, device identifiers (for
+example IMEI, serial number or MAC address) or the advertising ID.</p>
+<p>The data goes through our server only to children in the same room. When a child knocks on a room, the
+server shows their outfit to the room's creator before letting them in, so the creator sees who is
+knocking. The server only forwards the data: it does not compute the game, stores nothing on disk and every
+10 minutes logs only counts (how many rooms and connections). It keeps the last state and outfit of each
+child only in memory, so that a friend who joins later sees them at once; it forgets them when the child
+leaves or does not come back within 2 minutes after a dropout, and a room disappears at the latest 2 minutes
+after everyone has left.</p>
+<p>The server runs at a hosting provider in the European Union that processes the data only as our
+processor under a data processing agreement. The connection is encrypted (TLS).</p>
+<p>When connecting, the server sees the phone's IP address, like every server on the internet. It uses it
+only during the connection to deliver messages and to keep one address from taking up the whole server (at
+most 128 connections and 32 rooms at a time from one IPv4 address and at most 32 connections and 8 rooms from
+one IPv6 network), and never writes it anywhere. For this purpose, a room created by the phone carries a keyed
+fingerprint of the address (not the address itself): it is kept only in memory while the room exists, at most
+120 seconds after the last child disconnects. If a wrong room code comes from an address, the server keeps
+in memory only a one-way fingerprint of the address (not the address
+itself) to limit code guessing, for at most 10 minutes after the last wrong code, and then deletes it. The
+server gives the phone a connection number and a random key for returning after a dropout; both live only
+in memory and disappear when the child leaves the room.</p>
+<p>Legal basis: we process playing-together data to provide the feature the child asks for with the
+parent's permission (Art. 6(1)(b) GDPR), and the address fingerprint after a wrong code and the limit on
+connections and rooms from one address in our legitimate interest in protecting the service from code guessing and
+overload (Art. 6(1)(f) GDPR).</p>
+<p>A parent can turn it off at any time: the Together button, the lock in the top right corner, the adult
+gate and Turn off. The child leaves a room with one tap, and rooms are not saved when the game closes.</p>
 
 <h2>Android backup</h2>
 <p>Android may back up the progress file and the sound setting to the phone user's Google account and
@@ -105,18 +227,30 @@ be turned off in the phone's settings (Google → Backup).</p>
 <h2>Crash reports</h2>
 <p>If the user has allowed sharing diagnostics in the phone's settings, Google Play may show the
 developer aggregated, anonymous reports about crashes and freezes of the game (Android vitals). The
-game itself sends nothing.</p>
+game itself does not send crash reports.</p>
 
 <h2>Permissions</h2>
-<p>The game requests no permissions that the user has to confirm. It has two normal permissions that
-Android grants at installation: purchasing through Google Play (<code>com.android.vending.BILLING</code>)
-and checking whether the phone is connected to a network (<code>android.permission.ACCESS_NETWORK_STATE</code>,
-required by the Google Play Billing library). The game has no internet access and does not use
-location, camera, microphone, contacts or device identifiers.</p>
+<p>The game requests no permissions that the user has to confirm. It has three normal permissions that
+Android grants at installation: internet access (<code>android.permission.INTERNET</code>) for playing
+together and for the Google Play Billing library, purchasing through Google Play
+(<code>com.android.vending.BILLING</code>) and checking whether the phone is connected to a network
+(<code>android.permission.ACCESS_NETWORK_STATE</code>, required by the Google Play Billing library). The game
+does not use location, camera, microphone or contacts and does not read device identifiers (IMEI, serial
+number, MAC address) or the advertising ID; when playing together, the server sees the phone's IP address
+and gives it a connection number (see Playing together).</p>
 
 <h2>Children</h2>
-<p>Mixopop is a game for children. Because it collects no data, it does not send or store children's
-data either. There is no free text and no contact with other people in the game.</p>
+<p>Mixopop is a game for children. Without playing together, the game sends nothing from children except
+the Google Play Billing library's technical records (see What is stored). When playing together, only what
+is described above is sent, and only to children in the same room; there is no free text, voice, names or
+own pictures, and a friend joins only through the code when the room's creator lets them in.</p>
+<p>Children in the USA (COPPA): we use the IP address and the connection number only to operate and protect
+the service (delivering messages to the children in the room, limiting connections from one address and
+limiting code guessing). We do not collect
+children's names, contact details, the phone's location or other personal information, we store nothing and
+we use nothing for advertising or profiling. The Google Play Billing library's technical records are
+processed by Google under its own terms (see What is stored). A parent can contact us at any time at
+<a href="mailto:info@mptc-technologies.com">info@mptc-technologies.com</a>.</p>
 
 <h2>Payments</h2>
 <p>The game offers one in-app purchase that unlocks all worlds; the beach is free. The price and the
@@ -129,10 +263,26 @@ supervised with Family Link, the parent can set in its settings that purchases n
 <h2>How to delete data</h2>
 <p>Uninstalling the game deletes the progress on the phone. The backup in the Google account is part of
 the whole phone's backup; it can be deleted in the Google account settings (Google Drive → Backups),
-but that deletes the backup of the whole device, not only this game.</p>
+but that deletes the backup of the whole device, not only this game. There is nothing to delete on the
+server: playing-together data is not stored and the address fingerprint disappears at the latest
+10 minutes after the last wrong code and 120 seconds after the last child disconnects from the room.</p>
+
+<h2>Your rights</h2>
+<p>Under the GDPR, the child and their parent have the right of access, rectification, erasure and
+portability, the right to restrict processing and the right to object to processing based on legitimate
+interest (Art. 21 GDPR), that is, to the address fingerprint after a wrong code and the limit on
+connections and rooms from one address. The server does not store playing-together data and the fingerprint
+disappears at the latest 10 minutes after the last wrong code and 120 seconds after the last child disconnects
+from the room, so once a room has ended we
+hold nothing about the child; the Google Play Billing library's technical records are managed by Google.
+Send requests and questions to <a href="mailto:info@mptc-technologies.com">info@mptc-technologies.com</a>.
+You also have the right to lodge a complaint with a supervisory authority (Art. 13(2) and Art. 77 GDPR) —
+in Slovakia the Office for Personal Data Protection of the Slovak Republic, elsewhere the supervisory
+authority in your country.</p>
 
 <h2>Changes</h2>
-<p>If this policy changes, the new version will be published on this page with a new effective date.</p>
+<p>If this policy changes, the new version will be published on this page with a new effective date. This
+version is effective from 30 November 2026.</p>
 </section>
 </body>
 </html>
